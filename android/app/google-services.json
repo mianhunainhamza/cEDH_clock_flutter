@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673794762950",
+    "project_id": "cedh-chess-timer",
+    "storage_bucket": "cedh-chess-timer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673794762950:android:ed6f9143bfebc9666ccfc7",
+        "android_client_info": {
+          "package_name": "com.example.cedh_chess_timer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwE29MuStY-ZeT6je20d9BXvOBXRg1HWc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
